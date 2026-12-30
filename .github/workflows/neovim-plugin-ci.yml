@@ -51,7 +51,7 @@ jobs:
             Add-Content -Path $env:GITHUB_PATH -Value $dir
           }
 
-      - uses: rhysd/action-setup-vim@v1.6.1
+      - uses: rhysd/action-setup-vim@v1.6.2
         id: vim
         with:
           neovim: true
